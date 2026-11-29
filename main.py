@@ -1185,14 +1185,18 @@ def draw_digest(cv):
     x0, y0 = 362, 664
     draw_text(cv, x0, y0 + 18, "ALSO ON SUNDAY 29 NOVEMBER", 14, INK)
     cv.fill_rect(x0, y0 + 24, 646, 2, RULE)
-    # Row geometry is derived from the font metrics, not guessed: a
-    # digest headline is all caps (no descenders), so its ink ends at
-    # its baseline; the summary's cap top sits GAP - SS below the
-    # headline baseline, and the next headline's cap top sits
-    # PITCH - GAP - descender(SS) below the summary's descender
-    # bottom. With HS=9, SS=8, GAP=11, PITCH=24 both gaps are clear
-    # and 12 rows fit between the rule and the footer.
-    HS, SS, GAP, PITCH, FIRST = 9, 8, 11, 24, y0 + 36
+    # Titles only, no summary lines. The two-line version (9px title +
+    # 8px summary, pitch 24) was verified broken twice: at 8px the
+    # stroke rasterizer emits broken 1px strokes, so each summary
+    # rendered as an illegible grey smear that visually merged with
+    # the title above it at 1x and at 3x zoom. A legible summary
+    # would need >=11px, which cannot fit 24 rows in this band.
+    # Titles-only at uniform 10px, pitch 24: every title fits
+    # (widest is 295px of 306 available), cap top of one row sits
+    # 14px below the previous row's baseline, so rows are clearly
+    # separated with visible whitespace. All 24 digest stories are
+    # kept, so the masthead's 35-story count still holds (3 + 8 + 24).
+    HS, PITCH, FIRST = 10, 24, y0 + 36
     col_w = 318
     for half in range(2):
         cx = x0 + half * (col_w + 10)
@@ -1200,9 +1204,8 @@ def draw_digest(cv):
             num, head, summ, region = DIGEST[half * 12 + i]
             by = FIRST + i * PITCH
             col = REGION_COLORS.get(region, (60, 60, 60))
-            cv.fill_rect(cx, by - 9, 8, 8, col)
-            draw_text(cv, cx + 12, by, str(num) + "  " + head, HS, INK)
-            draw_text(cv, cx + 12, by + GAP, summ, SS, (70, 70, 66))
+            cv.fill_rect(cx, by - HS, 9, 9, col)
+            draw_text(cv, cx + 13, by, str(num) + "  " + head, HS, INK)
 
 
 def draw_footer(cv):

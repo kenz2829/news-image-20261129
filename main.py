@@ -737,9 +737,9 @@ BIG3 = [
     (2, "TWO TANKERS HIT MINES, IRGC SAYS",
      "Two tankers struck mines; one ablaze with 2M+ barrels.",
      "Middle East", "IRGC via Middle East Eye, CBS", "ship"),
-    (3, "STOCKS RALLY AS OIL SLIDES",
-     "S&P's best week in a year; Shanghai up 3.73%, gold rebounds.",
-     "World", "Market reports", "chart"),
+    (3, "MOSCOW SAYS 1,017 DRONES DOWNED",
+     "Moscow says 1,017 drones downed overnight; attacks kill at least 4.",
+     "Europe", "AP, Al Jazeera", "drones"),
 ]
 
 GRID = [
@@ -770,52 +770,55 @@ GRID = [
 ]
 
 DIGEST = [
-    (12, "EL NINO FLOODS KILL 34 IN ECUADOR",
-     "Rivers overflow; 34 dead since August.", "Latin America"),
-    (13, "UGANDA IN FIRST EBOLA MRNA TRIAL",
-     "mRNA Ebola vaccine trial, with Moderna.", "Africa"),
-    (14, "HONDURAS BUS CRASH KILLS NINE",
-     "Bus falls into an abyss; 28 hurt.", "Latin America"),
-    (15, "HACKERS REACH US AIR FORCE CLOUD",
-     "Cloud One accessed, military says secure.", "North America"),
-    (16, "UK WELFARE SYSTEMS OFFLINE",
-     "DWP pulls systems offline; no data hit.", "Europe"),
-    (17, "NVIDIA CHIPS FOUND AT CHINA SITE",
-     "Blackwell chips reached a data centre.", "East Asia"),
-    (18, "OPENAI COUNTERSUES APPLE",
-     "OpenAI accuses Apple of stealing secrets.", "North America"),
-    (19, "BELGIUM HALTS GOOGLE CENTRE",
-     "Ordered to stop building; no permit.", "Europe"),
-    (20, "S&P CUTS FRANCE OUTLOOK",
-     "A+ kept, outlook cut; costs may rise.", "Europe"),
+    (12, "CHINA: REUNIFICATION UNSTOPPABLE",
+     "Beijing says Taiwan's return cannot be stopped.", "East Asia"),
+    (13, "CAMILLA: GIVE EVERY CHILD A BOOK",
+     "Queen urges a book for every Year 6 pupil.", "Europe"),
+    (14, "KOREAN VESSELS COLLIDE, 1 MISSING",
+     "Tug and fishing boat collide; captain missing.", "East Asia"),
+    (15, "SAMSUNG TO SHOW HUMANOID ROBOT",
+     "Plans to unveil first humanoid robot at CES in January.",
+     "East Asia"),
+    (16, "SWISS VOTE ON ARMS EXPORTS",
+     "Voters back easing arms exports; VAT rise rejected.", "Europe"),
+    (17, "KHAMENEI ORDERS SPY OVERHAUL",
+     "Parliament backs bill to overhaul spy agencies.", "Middle East"),
+    (18, "BONDI HERO GETS CROSS OF VALOUR",
+     "Al-Ahmed disarmed Bondi gunman; top bravery honour.", "Oceania"),
+    (19, "EVERTON HOLD LIVERPOOL IN DERBY",
+     "Derby ends 1-1; Liverpool drop points.", "Europe"),
+    (20, "EU PLANS FIRST HUMAN SPACEFLIGHT",
+     "Ministers to vote on a 10B euro crewed programme.", "Space"),
     (21, "INDIANA BANK SHUT, $5.9B",
      "United Fidelity shut; biggest since 2024.", "North America"),
-    (22, "DANGOTE REFINERY PLANS $47B IPO",
-     "Africa's biggest listing planned.", "Africa"),
-    (23, "MEASLES DEATHS HIT RECORD LOW",
-     "WHO: record low; vaccines saved 60M+.", "World"),
-    (24, "JAPAN BIRTHS RISE AFTER 11 YEARS",
-     "Births rise; 10M yen for a third child.", "East Asia"),
-    (25, "ESTONIA CLOSES LAST RUSSIA LINK",
-     "Crossing closes Dec 1; travellers stuck.", "Europe"),
+    (22, "YOGI LAUNCHES 104 PROJECTS",
+     "UP chief minister announces 104 projects in Gorakhpur.",
+     "South Asia"),
+    (23, "KATE'S 'HEAL' DOCUMENTARY AIRS",
+     "Princess of Wales film on healing premieres on BBC.", "Europe"),
+    (24, "PHILIPS UNVEILS NOVION CT",
+     "Philips announces next-generation Novion CT platform.", "Europe"),
+    (25, "GERMAN WINS AUSTRALIAN PGA",
+     "Von Dellingshausen wins by two at The Lakes.", "Oceania"),
     (26, "BEACH BOYS' MIKE LOVE DIES AT 85",
      "Co-wrote Surfin' USA and California Girls.", "North America"),
-    (27, "FALKLANDS COURT REJECTS OIL BID",
-     "ITLOS votes 18-3; Sea Lion can proceed.", "Atlantic"),
-    (28, "GEORGIA RALLIES FOR EU PATH",
-     "Tens of thousands march for the EU path.", "Europe"),
-    (29, "ALBANIA PROTESTS TURN VIOLENT",
-     "Students want Rama out; tear gas fired.", "Europe"),
+    (27, "EX-PAK SOLDIER DECLARES UPRISING",
+     "Ex-soldier urges armed uprising in PoK.", "South Asia"),
+    (28, "FEENEY WINS SUPERCARS TITLE",
+     "Feeney takes finale and maiden title by 43 points.", "Oceania"),
+    (29, "ALBANIA PROTESTS ENTER 2ND DAY",
+     "Second day; 12 more hurt as students demand Rama out.", "Europe"),
     (30, "CLASHES AS HASINA BACKERS RALLY",
      "Machetes and arson in Hasina's hometown.", "South Asia"),
-    (31, "UN CONDEMNS MSF STAFF KILLINGS",
-     "Strike killed two MSF staff at a clinic.", "Middle East"),
+    (31, "VERSTAPPEN WINS QATAR GP",
+     "Verstappen wins; title race goes to the finale.", "Middle East"),
     (32, "WEST BANK SETTLERS BURN 30 CARS",
-     "Raid kills a man; settlers burn 30 cars.", "Middle East"),
-    (33, "WEBB FINDS 13-BILLION-YEAR GALAXY",
-     "Galaxy may hold traces of the first stars.", "Space"),
-    (34, "ALBANESE ARRIVES IN MEXICO",
-     "Rapporteur barred by Costa Rica, in Mexico.", "Latin America"),
+     "Settlers burn 30 cars in Surif; army probes.", "Middle East"),
+    (33, "POPE OPENS ADVENT WITH PEACE PLEA",
+     "Pope urges silence, prayer and steps toward peace.", "Europe"),
+    (34, "AI BREAST-CANCER RISK TOOL DEBUTS",
+     "ScreenPoint launches MammoCloud and TRI5 risk tool.",
+     "North America"),
     (35, "PALMEIRAS WIN COPA LIBERTADORES",
      "Palmeiras win 1-0; a fourth title.", "Latin America"),
 ]
@@ -825,7 +828,7 @@ KPIS = ["S&P 7,297", "GOLD $3,652", "SHANGHAI +3.7%",
 
 FOOTER_SOURCES = (
     "Sources: Reuters, AP, AFP, BBC, Guardian, Al Jazeera, France 24, "
-    "CBS, ABC, Yonhap, CNBC, FIFA."
+    "CBS, ABC, Yonhap, CNBC, Nikkei, swissinfo, NDTV, F1, Vatican News."
 )
 DATE_CHECK = (
     "DATE CHECK \u2014 Not today: LA quake (Sat) \u2022 Macy's parade "
@@ -1029,11 +1032,41 @@ def scene_coin(cv, x, y, w, h):
                   (cx + w * 0.38, cy + h * 0.06)], RED)
 
 
+def scene_drones(cv, x, y, w, h):
+    cv.fill_rect(x, y, w, h, SKY)
+    # city silhouette along the bottom
+    cv.fill_rect(x, y + h * 0.80, w, h * 0.20, (52, 62, 84))
+    cv.fill_rect(x + w * 0.06, y + h * 0.66, w * 0.12, h * 0.14, (40, 50, 70))
+    cv.fill_rect(x + w * 0.26, y + h * 0.58, w * 0.10, h * 0.22, (40, 50, 70))
+    cv.fill_rect(x + w * 0.70, y + h * 0.64, w * 0.14, h * 0.16, (40, 50, 70))
+    cv.fill_rect(x + w * 0.88, y + h * 0.70, w * 0.08, h * 0.10, (40, 50, 70))
+    # a shoot-down burst in the sky
+    bx, by = x + w * 0.62, y + h * 0.30
+    cv.fill_poly(_star_points(bx, by, h * 0.14, h * 0.06, 8), (230, 120, 30))
+    cv.fill_circle(bx, by, h * 0.04, GOLD)
+
+    def drone(cx, cy, s):
+        # rotor arms (X) and rotor discs at the four corners
+        cv.thick_line(cx - s, cy - s, cx + s, cy + s, 2, INK)
+        cv.thick_line(cx + s, cy - s, cx - s, cy + s, 2, INK)
+        for (rx, ry) in ((cx - s, cy - s), (cx + s, cy - s),
+                         (cx - s, cy + s), (cx + s, cy + s)):
+            cv.fill_circle(rx, ry, max(2, int(s * 0.42)), PAPER)
+            cv.fill_circle(rx, ry, max(1, int(s * 0.16)), INK)
+        # body + red light
+        cv.fill_rect(cx - s * 0.45, cy - s * 0.30, s * 0.9, s * 0.6, INK)
+        cv.fill_circle(cx, cy, max(1, int(s * 0.16)), RED)
+
+    drone(x + w * 0.24, y + h * 0.32, 16)
+    drone(x + w * 0.46, y + h * 0.20, 13)
+    drone(x + w * 0.84, y + h * 0.44, 10)
+
+
 SCENES = {
     "ballot": scene_ballot, "ship": scene_ship, "chart": scene_chart,
     "dove": scene_dove, "convoy": scene_convoy, "court": scene_court,
     "blast": scene_blast, "building": scene_building, "star": scene_star,
-    "coin": scene_coin,
+    "coin": scene_coin, "drones": scene_drones,
 }
 
 
@@ -1058,7 +1091,7 @@ CONTINENTS = [
 
 # (story number, x, y) in the same 330 x 300 panel space.
 PINS = [
-    (1, 172, 66), (2, 238, 104), (3, 72, 72), (4, 204, 52),
+    (1, 172, 66), (2, 238, 104), (3, 232, 42), (4, 204, 52),
     (5, 232, 112), (6, 296, 136), (7, 268, 118), (8, 226, 100),
     (9, 290, 108), (10, 296, 216), (11, 276, 142),
 ]
